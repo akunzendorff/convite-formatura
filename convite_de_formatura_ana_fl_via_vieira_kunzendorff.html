@@ -1,0 +1,1483 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Convite de formatura de Ana Flávia Vieira Kunzendorff — FATEC Registro, 25 de fevereiro de 2027, no Espaço LaBlanca. Confirme sua presença.">
+    <meta name="theme-color" content="#000000">
+    <title>Formatura | Ana Flávia Vieira Kunzendorff</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Playfair Display, Inter e JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <!-- Font Awesome para Ícones -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        bgDark: '#000000',
+                        cardDark: '#08080D',
+                        cardHover: '#12121C',
+                        marsala: '#7C3AED',
+                        marsalaLight: '#A855F7',
+                        gold: '#38BDF8',
+                        goldLight: '#7DD3FC',
+                        neonPink: '#F472B6',
+                    },
+                    fontFamily: {
+                        sans: ['JetBrains Mono', 'monospace'],
+                        serif: ['JetBrains Mono', 'monospace'],
+                        mono: ['JetBrains Mono', 'monospace'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        html {
+            scroll-padding-top: 5.5rem;
+        }
+        body {
+            background-color: #000000;
+            color: #E5E7EB;
+            line-height: 1.6;
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+            text-rendering: optimizeLegibility;
+        }
+        img, svg, video {
+            max-width: 100%;
+            height: auto;
+        }
+        :focus-visible {
+            outline: 2px solid #F472B6;
+            outline-offset: 3px;
+            border-radius: 4px;
+        }
+        .skip-link {
+            position: absolute;
+            left: -9999px;
+            top: 0;
+            z-index: 60;
+            background: #F472B6;
+            color: #000;
+            font-weight: 700;
+            padding: 0.75rem 1.25rem;
+            border-radius: 0 0 0.75rem 0;
+        }
+        .skip-link:focus {
+            left: 0;
+        }
+        .glass-nav {
+            background: rgba(0, 0, 0, 0.85);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border-bottom: 1px solid rgba(168, 85, 247, 0.25);
+        }
+        .gold-gradient-text {
+            background: linear-gradient(135deg, #38BDF8 0%, #A855F7 50%, #F472B6 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .card-border {
+            border: 1px solid rgba(168, 85, 247, 0.18);
+            transition: all 0.3s ease;
+        }
+        .card-border:hover {
+            border-color: rgba(168, 85, 247, 0.55);
+            box-shadow: 0 0 22px rgba(124, 58, 237, 0.25);
+            transform: translateY(-2px);
+        }
+        .bg-grid-pattern {
+            background-image: radial-gradient(rgba(56, 189, 248, 0.12) 1px, transparent 1px);
+            background-size: 28px 28px;
+        }
+        .terminal-window {
+            background: #08080D;
+            border: 1px solid rgba(168, 85, 247, 0.25);
+            border-radius: 1rem;
+            box-shadow: 0 0 30px rgba(124, 58, 237, 0.15);
+            overflow: hidden;
+        }
+        .terminal-bar {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.65rem 1rem;
+            background: rgba(124, 58, 237, 0.08);
+            border-bottom: 1px solid rgba(168, 85, 247, 0.2);
+        }
+        .terminal-dot {
+            width: 0.6rem;
+            height: 0.6rem;
+            border-radius: 9999px;
+            display: inline-block;
+        }
+        .terminal-prompt::before {
+            content: '> ';
+            color: #F472B6;
+            font-weight: 700;
+        }
+        .terminal-cursor {
+            display: inline-block;
+            width: 0.55em;
+            height: 1em;
+            margin-left: 0.15em;
+            background: #F472B6;
+            vertical-align: -0.15em;
+            animation: blink 1.1s steps(1) infinite;
+        }
+        @keyframes blink {
+            0%, 49% { opacity: 1; }
+            50%, 100% { opacity: 0; }
+        }
+        @keyframes slide-in {
+            0% { opacity: 0; transform: translateY(24px) scale(0.96); filter: blur(6px); }
+            60% { opacity: 1; filter: blur(0); }
+            100% { opacity: 1; transform: translateY(0) scale(1); filter: blur(0); }
+        }
+        .slide-in {
+            animation: slide-in 0.45s cubic-bezier(0.22, 1, 0.36, 1) both;
+        }
+        .wizard-step h1,
+        .wizard-step h2 {
+            text-shadow: 0 0 18px rgba(168, 85, 247, 0.35), 0 0 32px rgba(244, 114, 182, 0.18);
+        }
+        /* Fundo animado */
+        @keyframes blob-float {
+            0%, 100% { transform: translate(0, 0) scale(1); }
+            33% { transform: translate(30px, -20px) scale(1.08); }
+            66% { transform: translate(-20px, 20px) scale(0.94); }
+        }
+        .fx-blob {
+            position: fixed;
+            border-radius: 9999px;
+            filter: blur(70px);
+            opacity: 0.22;
+            pointer-events: none;
+            z-index: 0;
+            animation: blob-float 14s ease-in-out infinite;
+        }
+        @keyframes float-shape {
+            0% { transform: translateY(0) rotate(0deg); opacity: 0; }
+            10% { opacity: 0.55; }
+            90% { opacity: 0.35; }
+            100% { transform: translateY(-120vh) rotate(360deg); opacity: 0; }
+        }
+        .fx-float {
+            position: fixed;
+            bottom: -40px;
+            pointer-events: none;
+            z-index: 1;
+            animation: float-shape linear infinite;
+            filter: drop-shadow(0 0 8px rgba(244, 114, 182, 0.5));
+        }
+        @keyframes heart-pop {
+            0% { transform: translateY(0) scale(0.4); opacity: 0; }
+            15% { opacity: 1; }
+            70% { opacity: 0.9; }
+            100% { transform: translateY(-160px) scale(1.15); opacity: 0; }
+        }
+        .fx-heart {
+            position: fixed;
+            pointer-events: none;
+            z-index: 3;
+            animation: heart-pop 3.2s ease-out forwards;
+            will-change: transform, opacity;
+            filter: drop-shadow(0 0 8px rgba(244, 114, 182, 0.7));
+        }
+        @keyframes glow-pulse {
+            0%, 100% { box-shadow: 0 0 18px rgba(168, 85, 247, 0.25); }
+            50% { box-shadow: 0 0 34px rgba(244, 114, 182, 0.5); }
+        }
+        .fx-glow {
+            animation: glow-pulse 3s ease-in-out infinite;
+        }
+        @keyframes shimmer {
+            0% { background-position: -200% 0; }
+            100% { background-position: 200% 0; }
+        }
+        .fx-shimmer {
+            background-image: linear-gradient(110deg, transparent 25%, rgba(244, 114, 182, 0.22) 50%, transparent 75%);
+            background-size: 200% 100%;
+            animation: shimmer 3.5s linear infinite;
+        }
+        @keyframes flash {
+            0% { opacity: 0; }
+            30% { opacity: 0.5; }
+            100% { opacity: 0; }
+        }
+        .fx-flash {
+            animation: flash 0.5s ease-out forwards;
+        }
+        @media (prefers-reduced-motion: reduce) {
+            html, html.scroll-smooth {
+                scroll-behavior: auto !important;
+            }
+            *, ::before, ::after {
+                animation-duration: 0.001ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: 0.001ms !important;
+            }
+            .terminal-cursor {
+                animation: none;
+                opacity: 1;
+            }
+        }
+    </style>
+</head>
+<body class="font-sans antialiased selection:bg-marsala selection:text-white">
+
+    <a href="#wizard" class="skip-link">Pular para o conteúdo</a>
+
+    <!-- Efeitos de fundo (brilhos e formas) -->
+    <div class="fixed inset-0 overflow-hidden pointer-events-none" aria-hidden="true">
+        <div class="fx-blob w-72 h-72 bg-purple-600 -left-16 top-10"></div>
+        <div class="fx-blob w-64 h-64 bg-pink-500 right-0 top-1/3" style="animation-delay:-4s"></div>
+        <div class="fx-blob w-72 h-72 bg-sky-500 left-1/4 bottom-0" style="animation-delay:-8s"></div>
+
+        <div class="fx-float text-3xl" style="left:6%; animation-duration:17s; animation-delay:-2s">💖</div>
+        <div class="fx-float text-2xl" style="left:20%; animation-duration:21s; animation-delay:-9s">✨</div>
+        <div class="fx-float text-4xl" style="left:38%; animation-duration:19s; animation-delay:-5s">💕</div>
+        <div class="fx-float text-2xl" style="left:56%; animation-duration:23s; animation-delay:-13s">⭐</div>
+        <div class="fx-float text-3xl" style="left:74%; animation-duration:18s; animation-delay:-7s">💘</div>
+        <div class="fx-float text-2xl" style="left:88%; animation-duration:22s; animation-delay:-15s">🌸</div>
+    </div>
+
+    <div id="fx-layer" class="fixed inset-0 overflow-hidden pointer-events-none" aria-hidden="true"></div>
+    <div id="fx-flash" class="fixed inset-0 pointer-events-none z-50 opacity-0" aria-hidden="true" style="background:radial-gradient(circle at 50% 40%, rgba(244,114,182,0.35), rgba(168,85,247,0.18) 45%, transparent 70%)"></div>
+
+    <!-- Barra de progresso do assistente -->
+    <div class="fixed inset-x-0 top-0 z-50 h-0.5 pointer-events-none" aria-hidden="true">
+        <div id="scroll-progress" class="h-full w-0 bg-gradient-to-r from-sky-400 via-purple-500 to-pink-400 transition-all duration-300"></div>
+    </div>
+
+    <main id="wizard" class="pt-24 pb-32 px-4 sm:px-6 min-h-screen">
+        <div class="max-w-3xl mx-auto">
+
+            <!-- SLIDE 1 — BOAS-VINDAS -->
+            <section class="wizard-step min-h-[68vh] flex flex-col justify-center" data-step="1" aria-labelledby="step1-title">
+                <div class="text-center">
+                    <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-cardDark border border-gold/30 mb-8 shadow-md">
+                        <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                        <span class="font-mono text-xs text-goldLight tracking-wider">STATUS: 200 OK — FORMADA<span class="terminal-cursor"></span></span>
+                    </div>
+                    <p class="uppercase tracking-[0.25em] text-xs text-gray-400 mb-4">Convite de Formatura</p>
+                    <h1 id="step1-title" class="font-serif text-4xl sm:text-6xl font-bold leading-tight mb-6 gold-gradient-text break-words">
+                        Eu vou me formar!!
+                    </h1>
+                    <p class="text-lg sm:text-2xl text-gray-100 font-medium max-w-2xl mx-auto mb-8 leading-relaxed">
+                        E você é o convidado especial dessa noite que vai ficar marcada na memória.
+                    </p>
+                    <div class="text-sm text-gray-300">Desenvolvimento de Software Multiplataforma</div>
+                    <div class="font-mono text-xs text-gold uppercase tracking-widest mt-1">FATEC Registro • Turma 2027</div>
+                </div>
+            </section>
+
+            <!-- SLIDE 2 — O GRANDE DIA -->
+            <section class="wizard-step hidden min-h-[68vh] flex flex-col justify-center" data-step="2" aria-labelledby="step2-title">
+                <div class="text-center mb-8">
+                    <span class="font-mono text-xs text-gold uppercase tracking-widest terminal-prompt">// O grande dia</span>
+                    <h2 id="step2-title" class="font-serif text-3xl sm:text-4xl font-bold text-white mt-2">Já marca na sua agenda!!</h2>
+                </div>
+
+                <div class="bg-cardDark/90 card-border rounded-2xl p-6 sm:p-8 max-w-xl mx-auto text-center shadow-2xl">
+                    <p class="font-serif text-2xl sm:text-3xl text-white font-semibold">25 de Fevereiro de 2027</p>
+                    <p class="text-sm text-gray-400 mt-1">quinta-feira, às 19h</p>
+                    <div class="mt-5 inline-flex items-center gap-2 text-marsalaLight font-semibold text-sm">
+                        <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+                        <span>Espaço LaBlanca — Registro/SP</span>
+                        <br>
+                    </div>
+                    <a href="https://www.google.com/maps/search/?api=1&query=R.+Kinzo+Tsunida,+17+-+Jardim+Sao+Mateus,+Registro+-+SP,+11900-000" target="_blank" rel="noopener noreferrer" class="mt-5 inline-flex items-center justify-center gap-2 bg-gold hover:bg-goldLight text-bgDark font-semibold py-3 px-5 rounded-xl transition text-sm">
+                        <i class="fa-solid fa-map-location-dot" aria-hidden="true"></i>
+                        Abrir no Google Maps
+                    </a>
+                </div>
+            </section>
+
+            <!-- SLIDE 3 — CONTAGEM REGRESSIVA -->
+            <section class="wizard-step hidden min-h-[68vh] flex flex-col justify-center" data-step="3" aria-labelledby="step3-title">
+                <div class="text-center mb-8">
+                    <span class="font-mono text-xs text-gold uppercase tracking-widest terminal-prompt">// Contagem regressiva</span>
+                    <h2 id="step3-title" class="font-serif text-3xl sm:text-5xl font-bold leading-tight text-white mt-2 max-w-2xl mx-auto">Não tem desculpa para não ir hein!!</h2>
+                </div>
+
+                <div class="text-center">
+                    <p class="text-xs uppercase tracking-widest text-gray-400 mb-4">Faltam</p>
+                    <div class="grid grid-cols-4 gap-2 sm:gap-4 max-w-md mx-auto">
+                        <div class="bg-cardDark card-border rounded-xl py-3 px-2">
+                            <span id="cd-days" class="font-mono text-2xl sm:text-3xl font-bold text-white block">00</span>
+                            <span class="text-xs uppercase text-gray-400">Dias</span>
+                        </div>
+                        <div class="bg-cardDark card-border rounded-xl py-3 px-2">
+                            <span id="cd-hours" class="font-mono text-2xl sm:text-3xl font-bold text-white block">00</span>
+                            <span class="text-xs uppercase text-gray-400">Horas</span>
+                        </div>
+                        <div class="bg-cardDark card-border rounded-xl py-3 px-2">
+                            <span id="cd-minutes" class="font-mono text-2xl sm:text-3xl font-bold text-white block">00</span>
+                            <span class="text-xs uppercase text-gray-400">Min</span>
+                        </div>
+                        <div class="bg-cardDark card-border rounded-xl py-3 px-2">
+                            <span id="cd-seconds" class="font-mono text-2xl sm:text-3xl font-bold text-gold block">00</span>
+                            <span class="text-xs uppercase text-gray-400">Seg</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SLIDE 4 — CHEGADA & FOTOS -->
+            <section class="wizard-step hidden min-h-[68vh] flex flex-col justify-center" data-step="4" aria-labelledby="step4-title">
+                <div class="text-center mb-8">
+                    <span class="font-mono text-xs text-gold uppercase tracking-widest terminal-prompt">// Chega mais cedo</span>
+                    <h2 id="step4-title" class="font-serif text-3xl sm:text-4xl font-bold text-white mt-2">Vem tirar foto comigo!</h2>
+                    <p class="text-gray-300 text-base sm:text-lg mt-3 max-w-2xl mx-auto leading-relaxed">
+                        A cerimônia começa  às 19h, mas você pode chegar antes e garantir suas fotos com a estrela da noite (eu rs).
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 max-w-2xl mx-auto">
+                    <div class="bg-cardDark card-border rounded-2xl p-6 text-center">
+                        <div class="w-12 h-12 rounded-xl bg-gold/15 text-gold flex items-center justify-center mx-auto mb-4">
+                            <i class="fa-solid fa-camera-retro text-xl" aria-hidden="true"></i>
+                        </div>
+                        <p class="font-mono text-xl font-bold text-gold mb-1">18h00</p>
+                        <p class="text-sm text-gray-300">Recepção antecipada para as fotos</p>
+                    </div>
+                    <div class="bg-cardDark card-border rounded-2xl p-6 text-center">
+                        <div class="w-12 h-12 rounded-xl bg-marsala/20 text-marsalaLight flex items-center justify-center mx-auto mb-4">
+                            <i class="fa-solid fa-champagne-glasses text-xl" aria-hidden="true"></i>
+                        </div>
+                        <p class="font-mono text-xl font-bold text-white mb-1">19h00</p>
+                        <p class="text-sm text-gray-300">Início oficial da cerimônia</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SLIDE 5 — COMIDA BOA & OPEN BAR -->
+            <section class="wizard-step hidden min-h-[68vh] flex flex-col justify-center" data-step="5" aria-labelledby="step5-title">
+                <div class="text-center mb-8">
+                    <span class="font-mono text-xs text-gold uppercase tracking-widest terminal-prompt">// Comida &amp; bebida</span>
+                    <h2 id="step5-title" class="font-serif text-3xl sm:text-4xl font-bold text-white mt-2">Comida boa e open bar!</h2>
+                    <p class="text-gray-300 text-sm sm:text-base mt-3 max-w-2xl mx-auto leading-relaxed">
+                        Tem comida boa à beça e bebida liberada a noite toda. 🍹
+                    </p>
+                </div>
+
+                <!-- OPEN BAR EM DESTAQUE -->
+                <div class="relative overflow-hidden rounded-2xl border-2 border-pink-500/50 bg-gradient-to-r from-purple-950/70 via-fuchsia-950/50 to-sky-950/50 p-5 sm:p-6 mb-6 shadow-[0_0_28px_rgba(244,114,182,0.28)]">
+                    <span class="absolute -right-4 -top-6 text-7xl opacity-10 select-none" aria-hidden="true">🍹</span>
+                    <div class="relative flex items-start gap-4">
+                        <div class="w-12 h-12 rounded-xl bg-pink-500/20 text-pink-300 flex items-center justify-center shrink-0">
+                            <i class="fa-solid fa-martini-glass-citrus text-xl" aria-hidden="true"></i>
+                        </div>
+                        <div>
+                            <div class="flex flex-wrap items-center gap-2">
+                                <h3 class="font-serif text-xl sm:text-2xl font-bold text-white">Open Bar Incluso</h3>
+                                <span class="text-[10px] font-mono uppercase tracking-widest px-2 py-0.5 rounded bg-pink-500 text-black font-bold">a noite toda</span>
+                            </div>
+                            <p class="text-sm sm:text-base text-gray-100 mt-1.5 leading-relaxed">
+                                Drinks variados (com e sem álcool), cerveja, refrigerantes, sucos e água liberados durante todo o evento.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+            </section>
+
+            <!-- SLIDE 6 — DETALHES DO CARDÁPIO -->
+            <section class="wizard-step hidden min-h-[68vh] flex flex-col justify-center" data-step="6" aria-labelledby="step6-title">
+                <div class="text-center mb-8">
+                    <span class="font-mono text-xs text-gold uppercase tracking-widest terminal-prompt">// O cardápio</span>
+                    <h2 id="step6-title" class="font-serif text-3xl sm:text-4xl font-bold text-white mt-2">O que vai ter pra encher o bucho?</h2>
+                </div>
+
+                <div class="flex flex-col sm:flex-row sm:flex-wrap justify-center gap-2 mb-6" id="menu-tabs" role="tablist" aria-label="Seções do cardápio">
+                    <button type="button" id="tabbtn-entradas" role="tab" aria-selected="true" aria-controls="tab-entradas" onclick="switchMenuTab('entradas', this)" class="menu-tab active w-full sm:w-auto px-5 py-3 rounded-xl text-sm font-medium bg-purple-900/60 text-purple-200 border border-purple-700/50 transition">
+                        Entradas
+                    </button>
+                    <button type="button" id="tabbtn-principais" role="tab" aria-selected="false" aria-controls="tab-principais" onclick="switchMenuTab('principais', this)" class="menu-tab w-full sm:w-auto px-5 py-3 rounded-xl text-sm font-medium bg-zinc-900 text-zinc-400 border border-zinc-800 hover:text-white transition">
+                        Pratos Principais &amp; Acompanhamentos
+                    </button>
+                    <button type="button" id="tabbtn-sobremesas" role="tab" aria-selected="false" aria-controls="tab-sobremesas" onclick="switchMenuTab('sobremesas', this)" class="menu-tab w-full sm:w-auto px-5 py-3 rounded-xl text-sm font-medium bg-zinc-900 text-zinc-400 border border-zinc-800 hover:text-white transition">
+                        Sobremesas
+                    </button>
+                </div>
+
+                <div class="terminal-window">
+                    <div class="terminal-bar">
+                        <span class="terminal-dot bg-pink-500"></span>
+                        <span class="terminal-dot bg-amber-400"></span>
+                        <span class="terminal-dot bg-emerald-400"></span>
+                        <span class="font-mono text-[11px] text-gray-500 ml-2">~/convite/cardapio.md</span>
+                    </div>
+
+                    <div class="p-5 sm:p-7">
+                        <div id="tab-entradas" role="tabpanel" aria-labelledby="tabbtn-entradas" class="menu-content">
+                            <h3 class="text-lg font-semibold text-sky-400 mb-4 flex items-center gap-2">
+                                <span aria-hidden="true">🍢</span> Entradas
+                            </h3>
+                            <ul class="grid grid-cols-1 md:grid-cols-2 gap-4 text-gray-200 text-sm md:text-base">
+                                <li class="p-3.5 rounded-xl bg-bgDark/60 border border-gray-800/80 flex justify-between items-center gap-3">
+                                    <span>Escondidinho de carne seca</span>
+                                    <span class="flex flex-wrap justify-end gap-1.5">
+                                        <span class="text-[11px] font-semibold shrink-0 px-2 py-0.5 rounded-full border bg-sky-500/15 text-sky-200 border-sky-500/40">Lactose</span>
+                                    </span>
+                                </li>
+                                <li class="p-3.5 rounded-xl bg-bgDark/60 border border-gray-800/80 flex justify-between items-center gap-3">
+                                    <span>Escondidinho de frango</span>
+                                    <span class="flex flex-wrap justify-end gap-1.5">
+                                        <span class="text-[11px] font-semibold shrink-0 px-2 py-0.5 rounded-full border bg-sky-500/15 text-sky-200 border-sky-500/40">Lactose</span>
+                                    </span>
+                                </li>
+                                <li class="p-3.5 rounded-xl bg-bgDark/60 border border-gray-800/80 flex justify-between items-center gap-3">
+                                    <span>Folhado de camarão</span>
+                                    <span class="flex flex-wrap justify-end gap-1.5">
+                                        <span class="text-[11px] font-semibold shrink-0 px-2 py-0.5 rounded-full border bg-pink-500/15 text-pink-200 border-pink-500/40">Frutos do mar</span>
+                                        <span class="text-[11px] font-semibold shrink-0 px-2 py-0.5 rounded-full border bg-amber-500/15 text-amber-200 border-amber-500/40">Glúten</span>
+                                    </span>
+                                </li>
+                                <li class="p-3.5 rounded-xl bg-bgDark/60 border border-gray-800/80 flex justify-between items-center gap-3">
+                                    <span>Bolinho de queijo</span>
+                                    <span class="flex flex-wrap justify-end gap-1.5">
+                                        <span class="text-[11px] font-semibold shrink-0 px-2 py-0.5 rounded-full border bg-sky-500/15 text-sky-200 border-sky-500/40">Lactose</span>
+                                        <span class="text-[11px] font-semibold shrink-0 px-2 py-0.5 rounded-full border bg-amber-500/15 text-amber-200 border-amber-500/40">Glúten</span>
+                                    </span>
+                                </li>
+                                <li class="p-3.5 rounded-xl bg-bgDark/60 border border-gray-800/80 flex justify-between items-center gap-3">
+                                    <span>Coxinha de frango</span>
+                                    <span class="flex flex-wrap justify-end gap-1.5">
+                                        <span class="text-[11px] font-semibold shrink-0 px-2 py-0.5 rounded-full border bg-amber-500/15 text-amber-200 border-amber-500/40">Glúten</span>
+                                    </span>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div id="tab-principais" role="tabpanel" aria-labelledby="tabbtn-principais" class="menu-content hidden space-y-6">
+                            <div>
+                                <h3 class="text-lg font-semibold text-sky-400 mb-3 flex items-center gap-2">
+                                    <span aria-hidden="true">🥩</span> Carnes &amp; Aves
+                                </h3>
+                                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                                    <div class="p-4 rounded-xl bg-bgDark/60 border border-gray-800/80">
+                                        <div class="flex items-start justify-between gap-2">
+                                            <p class="font-medium text-white">Cupim na manteiga</p>
+                                            <span class="text-[11px] font-semibold shrink-0 px-2 py-0.5 rounded-full border bg-sky-500/15 text-sky-200 border-sky-500/40">Lactose</span>
+                                        </div>
+                                        <p class="text-sm text-gray-400 mt-1">Carne bovina assada lentamente e finalizada na manteiga.</p>
+                                    </div>
+                                    <div class="p-4 rounded-xl bg-bgDark/60 border border-gray-800/80">
+                                        <div class="flex items-start justify-between gap-2">
+                                            <p class="font-medium text-white">Filé de frango ao creme de milho</p>
+                                            <span class="text-[11px] font-semibold shrink-0 px-2 py-0.5 rounded-full border bg-sky-500/15 text-sky-200 border-sky-500/40">Lactose</span>
+                                        </div>
+                                        <p class="text-sm text-gray-400 mt-1">Filé grelhado regado ao creme de milho.</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 pt-2 border-t border-gray-800/80">
+                                <div>
+                                    <h4 class="text-sm font-semibold uppercase tracking-wider text-pink-300 mb-3">Guarnições</h4>
+                                    <ul class="space-y-2.5 text-sm text-gray-200">
+                                        <li class="p-3 rounded-xl bg-bgDark/60 border border-gray-800/80">
+                                            <div class="flex items-start justify-between gap-2">
+                                                <span class="font-medium text-white">Risoto de açafrão e parmesão</span>
+                                                <span class="text-[11px] font-semibold shrink-0 px-2 py-0.5 rounded-full border bg-sky-500/15 text-sky-200 border-sky-500/40">Lactose</span>
+                                            </div>
+                                            <span class="block text-sm text-gray-400 mt-0.5">Cremoso e finalizado com parmesão</span>
+                                        </li>
+                                        <li class="p-3 rounded-xl bg-bgDark/60 border border-gray-800/80">
+                                            <span class="font-medium text-white">Batata rústica</span>
+                                            <span class="block text-sm text-gray-400 mt-0.5">Assada com ervas</span>
+                                        </li>
+                                    </ul>
+                                </div>
+
+                                <div>
+                                    <h4 class="text-sm font-semibold uppercase tracking-wider text-pink-300 mb-3">Saladas</h4>
+                                    <ul class="space-y-2.5 text-sm text-gray-200">
+                                        <li class="p-3 rounded-xl bg-bgDark/60 border border-gray-800/80">
+                                            <span class="font-medium text-white">Salada tropical</span>
+                                            <span class="block text-sm text-gray-400 mt-0.5">Mix de folhas frescas e frutas da estação</span>
+                                        </li>
+                                        <li class="p-3 rounded-xl bg-bgDark/60 border border-gray-800/80">
+                                            <span class="font-medium text-white">Bifum</span>
+                                            <span class="block text-sm text-gray-400 mt-0.5">Salada oriental com macarrão fino de arroz</span>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div id="tab-sobremesas" role="tabpanel" aria-labelledby="tabbtn-sobremesas" class="menu-content hidden space-y-6">
+                            <div>
+                                <h3 class="text-lg font-semibold text-sky-400 mb-3 flex items-center gap-2">
+                                    <span aria-hidden="true">🍨</span> Sobremesas
+                                </h3>
+                                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                                    <div class="p-4 rounded-xl bg-bgDark/60 border border-gray-800/80">
+                                        <div class="flex items-start justify-between gap-2">
+                                            <p class="font-medium text-white">Brownie com sorvete</p>
+                                            <span class="flex flex-wrap justify-end gap-1.5">
+                                                <span class="text-[11px] font-semibold shrink-0 px-2 py-0.5 rounded-full border bg-amber-500/15 text-amber-200 border-amber-500/40">Glúten</span>
+                                                <span class="text-[11px] font-semibold shrink-0 px-2 py-0.5 rounded-full border bg-emerald-500/15 text-emerald-200 border-emerald-500/40">Ovos</span>
+                                                <span class="text-[11px] font-semibold shrink-0 px-2 py-0.5 rounded-full border bg-sky-500/15 text-sky-200 border-sky-500/40">Lactose</span>
+                                            </span>
+                                        </div>
+                                        <p class="text-sm text-gray-400 mt-1">Servido morno com sorvete.</p>
+                                    </div>
+                                    <div class="p-4 rounded-xl bg-bgDark/60 border border-gray-800/80">
+                                        <div class="flex items-start justify-between gap-2">
+                                            <p class="font-medium text-white">Mousse de maracujá</p>
+                                            <span class="text-[11px] font-semibold shrink-0 px-2 py-0.5 rounded-full border bg-sky-500/15 text-sky-200 border-sky-500/40">Lactose</span>
+                                        </div>
+                                        <p class="text-sm text-gray-400 mt-1">Leve e refrescante.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <p class="mt-6 text-center text-sm text-gray-400 leading-relaxed">
+                    ⚠️ Tem alguma restrição alimentar, alergia ou intolerância? Me avisa no formulário de confirmação que eu já aviso o buffet com antecedência.
+                </p>
+            </section>
+
+            <!-- SLIDE 7 — VALORES: PERGUNTA -->
+            <section class="wizard-step hidden min-h-[68vh] flex flex-col justify-center" data-step="7" aria-labelledby="step7-title">
+                <div class="text-center">
+                    <span class="font-mono text-xs text-gold uppercase tracking-widest terminal-prompt">// Valores</span>
+                    <h2 id="step7-title" class="font-serif text-3xl sm:text-5xl font-bold leading-tight mt-3 text-white max-w-2xl mx-auto">
+                        Mas e quanto vai custar essa brincadeira?
+                    </h2>
+                    <p class="text-gray-300 text-base sm:text-lg mt-4 max-w-xl mx-auto leading-relaxed">
+                        É baratinho, não se acanhe. 😉
+                    </p>
+                </div>
+            </section>
+
+            <!-- SLIDE 8 — PAIS NÃO PAGAM -->
+            <section class="wizard-step hidden min-h-[68vh] flex flex-col justify-center" data-step="8" aria-labelledby="step8-title">
+                <div class="text-center mb-6">
+                    <span class="font-mono text-xs text-gold uppercase tracking-widest terminal-prompt">// Aviso importante</span>
+                    <h2 id="step8-title" class="font-serif text-3xl sm:text-4xl font-bold text-white mt-2">
+                        Se você é meu pai ou minha mãe, você não paga!!
+                    </h2>
+                    <button type="button" onclick="tocarPalmas()" class="mt-5 inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-pink-500 text-black font-semibold text-sm hover:bg-pink-400 active:scale-95 transition shadow-lg shadow-pink-900/30">
+                        <i class="fa-solid fa-volume-high" aria-hidden="true"></i>
+                        Palmas 💜
+                    </button>
+                </div>
+                <!-- Fotos com os pais -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 max-w-2xl mx-auto">
+                    <figure class="photo-slot relative aspect-[4/5] rounded-2xl bg-cardDark border border-purple-500/25 overflow-hidden shadow-lg shadow-purple-900/20">
+                        <img src="mae.jpg?v=2" alt="" loading="lazy" class="w-full h-full object-cover" onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');">
+                        <div class="hidden absolute inset-0 flex items-center justify-center text-gray-500">
+                            <i class="fa-regular fa-image text-2xl" aria-hidden="true"></i>
+                        </div>
+                    </figure>
+                    <figure class="photo-slot relative aspect-[4/5] rounded-2xl bg-cardDark border border-purple-500/25 overflow-hidden shadow-lg shadow-purple-900/20">
+                        <img src="pai.jpg?v=2" alt="" loading="lazy" class="w-full h-full object-cover" onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');">
+                        <div class="hidden absolute inset-0 flex items-center justify-center text-gray-500">
+                            <i class="fa-regular fa-image text-2xl" aria-hidden="true"></i>
+                        </div>
+                    </figure>
+                    
+                </div>
+                    
+            </section>
+
+            <!-- SLIDE 9 — VALORES -->
+            <section class="wizard-step hidden min-h-[68vh] flex flex-col justify-center" data-step="9" aria-labelledby="step9-title">
+                <div class="text-center mb-8">
+                    <span class="font-mono text-xs text-gold uppercase tracking-widest terminal-prompt">// Valores</span>
+                    <h2 id="step9-title" class="font-serif text-2xl sm:text-4xl font-bold text-white mt-2 max-w-3xl mx-auto leading-tight">
+                        Agora, caso você não tenha tido a sorte de me fabricar (que pena), os valores são:
+                    </h2>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                    <div class="bg-cardDark card-border rounded-2xl p-6 text-center relative overflow-hidden">
+                        <div class="w-12 h-12 rounded-full bg-emerald-500/15 text-emerald-400 flex items-center justify-center mx-auto mb-4">
+                            <i class="fa-solid fa-baby text-xl" aria-hidden="true"></i>
+                        </div>
+                        <h3 class="font-semibold text-lg text-white mb-1">Crianças até 5 anos</h3>
+                        <p class="text-xs text-gray-400 mb-4">Pequenos convidados</p>
+                        <div class="font-serif text-3xl font-bold text-emerald-400 mb-2">De grátis</div>
+                        <p class="text-xs text-gray-400">Não paga</p>
+                    </div>
+
+                    <div class="bg-cardDark card-border rounded-2xl p-6 text-center relative overflow-hidden">
+                        <div class="w-12 h-12 rounded-full bg-gold/15 text-gold flex items-center justify-center mx-auto mb-4">
+                            <i class="fa-solid fa-child-reaching text-xl" aria-hidden="true"></i>
+                        </div>
+                        <h3 class="font-semibold text-lg text-white mb-1">Crianças de 6 a 9 anos</h3>
+                        <p class="text-xs text-gray-400 mb-4">Meia-entrada infantil</p>
+                        <div class="font-serif text-3xl font-bold text-gold mb-2">R$ 77,00</div>
+                        <p class="text-xs text-gray-400">50% do valor do convite</p>
+                    </div>
+
+                    <div class="bg-cardDark card-border rounded-2xl p-6 text-center relative overflow-hidden">
+                        <div class="w-12 h-12 rounded-full bg-marsala/20 text-marsalaLight flex items-center justify-center mx-auto mb-4">
+                            <i class="fa-solid fa-user-tie text-xl" aria-hidden="true"></i>
+                        </div>
+                        <h3 class="font-semibold text-lg text-white mb-1">A partir de 10 anos</h3>
+                        <p class="text-xs text-gray-400 mb-4">Adultos e jovens</p>
+                        <div class="font-serif text-3xl font-bold text-gold mb-2">R$ 154,00</div>
+                        <p class="text-xs text-gray-400">Valor integral por pessoa</p>
+                    </div>
+                </div>
+
+                <div class="mt-8 max-w-2xl mx-auto bg-marsala/15 border border-marsala/40 rounded-2xl p-5 text-center">
+                    <p class="text-sm sm:text-base text-gray-200 leading-relaxed">
+                        <i class="fa-solid fa-hand-holding-dollar text-gold mr-1" aria-hidden="true"></i>
+                        Alinhamos a forma de pagamento depois da sua confirmação 💜
+                    </p>
+                </div>
+            </section>
+
+            <!-- SLIDE 10 — PRAZO DE CONFIRMAÇÃO -->
+            <section class="wizard-step hidden min-h-[68vh] flex flex-col justify-center" data-step="10" aria-labelledby="step10-title">
+                <div class="text-center">
+                    <span class="font-mono text-xs text-gold uppercase tracking-widest terminal-prompt">// Até quando confirmar</span>
+                    <h2 id="step10-title" class="font-serif text-3xl sm:text-4xl font-bold text-white mt-2">Não deixe pra última hora!</h2>
+                    <p class="text-gray-300 text-base sm:text-lg mt-4 max-w-2xl mx-auto leading-relaxed">
+                        O prazo máximo pra confirmar é <strong class="text-white">15 de janeiro de 2027</strong>.
+                    </p>
+
+                    <div class="bg-marsala/15 border border-marsala/40 rounded-2xl p-5 sm:p-6 max-w-xl mx-auto mt-8 flex items-center gap-4 text-left">
+                        <div class="w-11 h-11 rounded-xl bg-marsala text-white flex items-center justify-center shrink-0">
+                            <i class="fa-regular fa-calendar-check text-xl" aria-hidden="true"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-white text-base">Confirme até 15 de Janeiro de 2027</h4>
+                            <p class="text-sm text-gray-300">Vou ficar muito feliz com a sua presença!</p>
+                        </div>
+                    </div>
+
+                    <div class="mt-8 flex flex-col sm:flex-row items-center justify-center gap-3">
+                        <button type="button" onclick="irParaPasso(11)" class="inline-flex items-center justify-center gap-2 bg-neonPink text-black hover:bg-pink-400 font-semibold px-6 py-3.5 rounded-xl transition text-sm shadow-lg shadow-pink-900/30">
+                            Confirmar agora
+                            <span aria-hidden="true">→</span>
+                        </button>
+                        <button type="button" onclick="irParaPasso(12)" class="inline-flex items-center justify-center gap-2 bg-cardDark text-gray-200 border border-gray-700 hover:text-white font-medium px-6 py-3.5 rounded-xl transition text-sm">
+                            Vou confirmar depois
+                        </button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SLIDE 11 — CONFIRMAÇÃO DE PRESENÇA -->
+            <section class="wizard-step hidden min-h-[68vh] flex flex-col justify-center" data-step="11" aria-labelledby="step11-title">
+                <div class="text-center mb-8">
+                    <span class="font-mono text-xs text-gold uppercase tracking-widest terminal-prompt">// Confirmação de presença</span>
+                    <h2 id="step11-title" class="font-serif text-3xl sm:text-4xl font-bold text-white mt-2">Vem comigo?</h2>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 max-w-xl mx-auto mb-6">
+                    <button type="button" id="btn-vou" onclick="escolherPresenca(true)" class="px-4 py-3 rounded-xl text-sm font-semibold bg-marsala text-white border border-marsala/50 transition">
+                        Sim, eu vou! 🎉
+                    </button>
+                    <button type="button" id="btn-nao-vou" onclick="escolherPresenca(false)" class="px-4 py-3 rounded-xl text-sm font-semibold bg-cardDark text-gray-300 border border-gray-700 hover:text-white transition">
+                        Não vou conseguir 😔
+                    </button>
+                </div>
+
+                <!-- Painel SIM -->
+                <div id="rsvp-yes-panel">
+                    <form id="rsvp-form" onsubmit="processarConfirmacao(event)" class="terminal-window rounded-2xl p-6 sm:p-8 shadow-2xl space-y-6">
+                        <div class="terminal-bar -mx-6 -mt-6 sm:-mx-8 sm:-mt-8">
+                            <span class="terminal-dot bg-pink-500"></span>
+                            <span class="terminal-dot bg-amber-400"></span>
+                            <span class="terminal-dot bg-emerald-400"></span>
+                            <span class="font-mono text-[11px] text-gray-500 ml-2">~/convite/confirmacao.sh</span>
+                        </div>
+
+                        <!-- Convidado Principal -->
+                        <div class="space-y-4">
+                            <div class="flex items-center justify-between gap-2">
+                                <h3 class="text-sm font-semibold uppercase tracking-wider text-gold flex items-center gap-2">
+                                    <i class="fa-solid fa-user" aria-hidden="true"></i>
+                                    1. Convidado Principal
+                                </h3>
+                                <span class="font-mono text-xs text-gray-400">Obrigatório</span>
+                            </div>
+
+                            <div class="grid grid-cols-1 sm:grid-cols-12 gap-4">
+                                <div class="sm:col-span-7">
+                                    <label for="main-name" class="block text-sm text-gray-400 mb-1.5">Nome completo</label>
+                                    <input type="text" id="main-name" required autocomplete="name" placeholder="Ex: Maria Silva Santos" class="w-full bg-bgDark border border-gray-700 focus:border-gold focus:outline-none rounded-xl px-4 py-3 text-sm text-white placeholder-gray-500">
+                                </div>
+                                <div class="sm:col-span-5">
+                                    <label for="main-age" class="block text-sm text-gray-400 mb-1.5">Faixa etária</label>
+                                    <select id="main-age" onchange="recalcularTotal()" class="w-full bg-bgDark border border-gray-700 focus:border-gold focus:outline-none rounded-xl px-3.5 py-3 text-sm text-white">
+                                        <option value="154" selected>10 anos ou mais — R$ 154,00</option>
+                                        <option value="77">6 a 9 anos — R$ 77,00</option>
+                                        <option value="0">Até 5 anos — Grátis</option>
+                                    </select>
+                                </div>
+                            </div>
+                        </div>
+
+                        <hr class="border-gray-800">
+
+                        <!-- Acompanhantes -->
+                        <div class="space-y-4">
+                            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                                <div>
+                                    <h3 class="text-sm font-semibold uppercase tracking-wider text-gold flex items-center gap-2">
+                                        <i class="fa-solid fa-users" aria-hidden="true"></i>
+                                        2. Acompanhantes (Opcional)
+                                    </h3>
+                                    <p class="text-sm text-gray-400 mt-0.5">Vai levar cônjuge, filhos ou irmãos? Adicione cada pessoa abaixo.</p>
+                                </div>
+                                <button type="button" onclick="adicionarAcompanhante()" class="inline-flex items-center justify-center gap-2 bg-marsala/20 hover:bg-marsala/30 text-marsalaLight border border-marsala/50 font-medium text-xs px-4 py-2.5 rounded-xl transition shrink-0">
+                                    <i class="fa-solid fa-plus" aria-hidden="true"></i>
+                                    Adicionar acompanhante
+                                </button>
+                            </div>
+
+                            <div id="guests-container" class="space-y-3"></div>
+                        </div>
+
+                        <hr class="border-gray-800">
+
+                        <!-- Alergias -->
+                        <div class="space-y-3">
+                            <h3 class="text-sm font-semibold uppercase tracking-wider text-gold flex items-center gap-2">
+                                <i class="fa-solid fa-utensils" aria-hidden="true"></i>
+                                3. Alergias ou Intolerâncias Alimentares
+                            </h3>
+
+                            <label class="inline-flex items-center gap-2.5 cursor-pointer select-none">
+                                <input type="checkbox" id="no-allergy-check" onchange="alternarCampoAlergia()" class="w-4 h-4 rounded accent-marsala bg-bgDark border-gray-700">
+                                <span class="text-sm text-gray-300">Nenhuma restrição alimentar no meu grupo</span>
+                            </label>
+
+                            <div id="allergy-input-wrapper">
+                                <textarea id="allergy-details" rows="2" placeholder="Se alguém do seu grupo tiver alergia ou intolerância (ex: lactose, glúten, amendoim, camarão), informe o nome da pessoa e a restrição..." class="w-full bg-bgDark border border-gray-700 focus:border-gold focus:outline-none rounded-xl px-4 py-3 text-sm text-white placeholder-gray-500"></textarea>
+                            </div>
+                        </div>
+
+                        <!-- Resumo financeiro -->
+                        <div class="bg-bgDark rounded-2xl p-5 border border-gold/30">
+                            <div class="flex items-center justify-between text-xs text-gray-400 mb-2">
+                                <span>Resumo da Adesão</span>
+                                <span id="summary-count" class="font-mono text-gray-300">1 pessoa</span>
+                            </div>
+                            <div id="summary-breakdown" class="text-xs text-gray-400 space-y-1 mb-3 pb-3 border-b border-gray-800">
+                                <div>• 1x Adulto / +10 anos (R$ 154,00)</div>
+                            </div>
+                            <div class="flex items-center justify-between">
+                                <span class="text-sm font-medium text-gray-200">Valor Total Estimado:</span>
+                                <span id="summary-total" class="font-serif text-2xl sm:text-3xl font-bold text-gold">R$ 154,00</span>
+                            </div>
+                        </div>
+
+                        <div id="form-error" class="hidden bg-red-950/70 border border-red-500/50 text-red-200 text-sm px-4 py-3 rounded-xl"></div>
+
+                        <button type="submit" class="w-full bg-gradient-to-r from-marsala to-marsalaLight hover:opacity-95 text-white font-semibold py-4 px-6 rounded-xl shadow-lg shadow-marsala/30 transition flex items-center justify-center gap-2 text-base">
+                            <i class="fa-solid fa-check-double" aria-hidden="true"></i>
+                            Gerar Confirmação de Presença
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Painel NÃO -->
+                <div id="rsvp-no-panel" class="hidden max-w-xl mx-auto text-center bg-cardDark card-border rounded-2xl p-8">
+                    <div class="text-3xl mb-3" aria-hidden="true">🥺</div>
+                    <h3 class="font-serif text-xl font-bold text-white mb-2">Poxa, vou sentir sua falta!</h3>
+                    <p class="text-sm text-gray-400 leading-relaxed mb-6">
+                        Obrigada por avisar. Se mudar de ideia, é só me chamar. 💜
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-3 justify-center">
+                        <a href="https://api.whatsapp.com/send?text=Oi%20Ana!%20Infelizmente%20n%C3%A3o%20vou%20conseguir%20ir%20na%20sua%20formatura%20%F0%9F%98%94" target="_blank" rel="noopener noreferrer" class="bg-emerald-600 hover:bg-emerald-500 text-white font-semibold py-3 px-5 rounded-xl transition text-sm inline-flex items-center justify-center gap-2">
+                            <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+                            Avisar no WhatsApp
+                        </a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SLIDE 12 — HOTÉIS -->
+            <section class="wizard-step hidden min-h-[68vh] flex flex-col justify-center" data-step="12" aria-labelledby="step12-title">
+                <div class="text-center mb-8">
+                    <span class="font-mono text-xs text-gold uppercase tracking-widest terminal-prompt">// Onde ficar</span>
+                    <h2 id="step12-title" class="font-serif text-3xl sm:text-4xl font-bold text-white mt-2">Se você vem de fora...</h2>
+                    <p class="text-gray-300 text-sm sm:text-base mt-2 max-w-2xl mx-auto leading-relaxed">
+                        Separei umas opções de hotel pertinho do LaBlanca pra facilitar a sua vida.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+                    <div class="bg-cardDark card-border rounded-2xl p-5 flex flex-col justify-between">
+                        <div>
+                            <span class="inline-block text-xs font-mono px-2.5 py-1 rounded bg-gold/10 text-gold mb-3">Centro</span>
+                            <h3 class="font-serif text-xl font-bold text-white mb-2">Regis Hotel I</h3>
+                            <p class="text-sm text-gray-400 leading-relaxed mb-5">
+                                R. São Francisco de Xavier, 83 - Centro, Registro - SP, 11900-000.
+                            </p>
+                        </div>
+                        <a href="https://www.google.com/maps/search/?api=1&query=Regis+Hotel+I+R.+S%C3%A3o+Francisco+de+Xavier,+83+-+Centro,+Registro+-+SP,+11900-000" target="_blank" rel="noopener noreferrer" class="w-full bg-bgDark hover:bg-gray-800 text-gray-200 border border-gray-700 py-3 px-4 rounded-xl text-sm font-medium transition flex items-center justify-center gap-2">
+                            <i class="fa-solid fa-arrow-up-right-from-square text-gold" aria-hidden="true"></i>
+                            Ver no Mapa / Reservar
+                        </a>
+                    </div>
+
+                    <div class="bg-cardDark card-border rounded-2xl p-5 flex flex-col justify-between">
+                        <div>
+                            <span class="inline-block text-xs font-mono px-2.5 py-1 rounded bg-gold/10 text-gold mb-3">Região Central</span>
+                            <h3 class="font-serif text-xl font-bold text-white mb-2">Hotel Valle Sul</h3>
+                            <p class="text-sm text-gray-400 leading-relaxed mb-5">
+                                Ótima estrutura e conforto no coração da cidade, ideal para quem busca praticidade durante a estadia no Vale do Ribeira.
+                            </p>
+                        </div>
+                        <a href="https://www.google.com/maps/search/?api=1&query=Hotel+Valle+Sul+Registro+SP" target="_blank" rel="noopener noreferrer" class="w-full bg-bgDark hover:bg-gray-800 text-gray-200 border border-gray-700 py-3 px-4 rounded-xl text-sm font-medium transition flex items-center justify-center gap-2">
+                            <i class="fa-solid fa-arrow-up-right-from-square text-gold" aria-hidden="true"></i>
+                            Ver no Mapa / Reservar
+                        </a>
+                    </div>
+
+                    <div class="bg-cardDark card-border rounded-2xl p-5 flex flex-col justify-between">
+                        <div>
+                            <span class="inline-block text-xs font-mono px-2.5 py-1 rounded bg-gold/10 text-gold mb-3">Centro</span>
+                            <h3 class="font-serif text-xl font-bold text-white mb-2">Hotel Estoril</h3>
+                            <p class="text-sm text-gray-400 leading-relaxed mb-5">
+                                Opção tradicional e bem avaliada no centro de Registro, com fácil acesso tanto pela BR-116 quanto para o Jardim São Mateus.
+                            </p>
+                        </div>
+                        <a href="https://www.google.com/maps/search/?api=1&query=Hotel+Estoril+Registro+SP" target="_blank" rel="noopener noreferrer" class="w-full bg-bgDark hover:bg-gray-800 text-gray-200 border border-gray-700 py-3 px-4 rounded-xl text-sm font-medium transition flex items-center justify-center gap-2">
+                            <i class="fa-solid fa-arrow-up-right-from-square text-gold" aria-hidden="true"></i>
+                            Ver no Mapa / Reservar
+                        </a>
+                    </div>
+                </div>
+
+                <div class="text-center mt-8">
+                    <p class="text-sm text-gray-400 mb-4">Qualquer dúvida, me chama! 💜</p>
+                    <button type="button" onclick="irParaPasso(1)" class="inline-flex items-center justify-center gap-2 bg-cardDark hover:bg-cardHover text-gray-200 border border-gray-700 font-medium py-3 px-5 rounded-xl transition text-sm">
+                        <i class="fa-solid fa-rotate-left" aria-hidden="true"></i>
+                        Voltar ao início
+                    </button>
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <!-- Navegação do assistente -->
+    <nav class="fixed bottom-0 inset-x-0 z-40 border-t border-purple-900/30 bg-black/90 backdrop-blur" aria-label="Navegação do assistente">
+        <div class="max-w-3xl mx-auto px-4 sm:px-6 py-3 flex items-center justify-between gap-3">
+            <button type="button" id="btn-prev" onclick="passoAnterior()" class="inline-flex items-center gap-2 text-sm font-medium px-4 py-2.5 rounded-xl bg-cardDark border border-gray-700 text-gray-200 hover:text-white transition disabled:cursor-not-allowed">
+                <span aria-hidden="true">←</span>
+                <span class="hidden sm:inline">Voltar</span>
+            </button>
+
+                        <div id="step-dots" class="hidden sm:flex items-center gap-1.5" aria-label="Passos da apresentação">
+                <button type="button" class="step-dot w-2.5 h-2.5 rounded-full bg-neonPink" data-step="1" aria-label="Ir para o slide 1"></button>
+                <button type="button" class="step-dot w-2.5 h-2.5 rounded-full bg-gray-700" data-step="2" aria-label="Ir para o slide 2"></button>
+                <button type="button" class="step-dot w-2.5 h-2.5 rounded-full bg-gray-700" data-step="3" aria-label="Ir para o slide 3"></button>
+                <button type="button" class="step-dot w-2.5 h-2.5 rounded-full bg-gray-700" data-step="4" aria-label="Ir para o slide 4"></button>
+                <button type="button" class="step-dot w-2.5 h-2.5 rounded-full bg-gray-700" data-step="5" aria-label="Ir para o slide 5"></button>
+                <button type="button" class="step-dot w-2.5 h-2.5 rounded-full bg-gray-700" data-step="6" aria-label="Ir para o slide 6"></button>
+                <button type="button" class="step-dot w-2.5 h-2.5 rounded-full bg-gray-700" data-step="7" aria-label="Ir para o slide 7"></button>
+                <button type="button" class="step-dot w-2.5 h-2.5 rounded-full bg-gray-700" data-step="8" aria-label="Ir para o slide 8"></button>
+                <button type="button" class="step-dot w-2.5 h-2.5 rounded-full bg-gray-700" data-step="9" aria-label="Ir para o slide 9"></button>
+                <button type="button" class="step-dot w-2.5 h-2.5 rounded-full bg-gray-700" data-step="10" aria-label="Ir para o slide 10"></button>
+                <button type="button" class="step-dot w-2.5 h-2.5 rounded-full bg-gray-700" data-step="11" aria-label="Ir para o slide 11"></button>
+                <button type="button" class="step-dot w-2.5 h-2.5 rounded-full bg-gray-700" data-step="12" aria-label="Ir para o slide 12"></button>
+            </div>
+
+            <button type="button" id="btn-next" onclick="proximoPasso()" class="inline-flex items-center gap-2 text-sm font-semibold px-4 py-2.5 rounded-xl bg-marsala hover:bg-marsalaLight text-white transition">
+                <span id="btn-next-label">Continuar</span>
+                <span aria-hidden="true">→</span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- MODAL DE CONFIRMAÇÃO -->
+    <div id="confirmation-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/80 backdrop-blur-sm">
+        <div class="bg-cardDark border border-purple-500/40 rounded-2xl max-w-lg w-full max-h-[90vh] overflow-y-auto p-6 sm:p-8 shadow-2xl relative animate-fade-in">
+            <button onclick="fecharModal()" aria-label="Fechar" class="absolute top-4 right-4 w-10 h-10 rounded-full bg-bgDark text-gray-400 hover:text-white flex items-center justify-center">
+                <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+            </button>
+
+            <div class="w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 flex items-center justify-center mb-4">
+                <i class="fa-solid fa-circle-check text-2xl" aria-hidden="true"></i>
+            </div>
+
+            <h3 class="font-serif text-2xl font-bold text-white mb-1">Resumo Pronto!</h3>
+            <p class="text-sm text-gray-400 mb-5">
+                Confira os dados abaixo e envie sua confirmação direto no meu WhatsApp. 💜
+            </p>
+
+            <div id="modal-summary-box" class="bg-bgDark border border-gray-800 rounded-xl p-4 text-xs text-gray-300 font-mono whitespace-pre-line max-h-60 overflow-y-auto mb-6 leading-relaxed"></div>
+
+            <div class="flex flex-col sm:flex-row gap-3">
+                <a id="whatsapp-send-link" href="#" target="_blank" rel="noopener noreferrer" class="flex-1 bg-emerald-600 hover:bg-emerald-500 text-white font-semibold py-3.5 px-5 rounded-xl transition flex items-center justify-center gap-2 text-sm shadow-lg shadow-emerald-900/40">
+                    <i class="fa-brands fa-whatsapp text-lg" aria-hidden="true"></i>
+                    Enviar no WhatsApp
+                </a>
+                <button onclick="copiarResumo()" class="bg-bgDark hover:bg-gray-800 text-gray-200 border border-gray-700 font-medium py-3.5 px-4 rounded-xl transition text-xs flex items-center justify-center gap-2">
+                    <i class="fa-regular fa-copy" aria-hidden="true"></i>
+                    <span id="btn-copy-summary">Copiar Texto</span>
+                </button>
+            </div>
+
+            <button type="button" onclick="fecharModal(); irParaPasso(12)" class="mt-3 w-full bg-purple-900/40 hover:bg-purple-900/60 text-purple-100 border border-purple-700/50 font-medium py-3 px-4 rounded-xl transition text-sm flex items-center justify-center gap-2">
+                Ver sugestões de hotéis
+                <span aria-hidden="true">→</span>
+            </button>
+        </div>
+    </div>
+
+
+    <script>
+        // ==========================================
+        // 1. CONTAGEM REGRESSIVA (25/02/2027 às 19:00)
+        // ==========================================
+        const targetDate = new Date('2027-02-25T19:00:00-03:00').getTime();
+
+        function atualizarContagem() {
+            const now = new Date().getTime();
+            const distance = targetDate - now;
+
+            if (distance <= 0) {
+                document.getElementById('cd-days').innerText = '00';
+                document.getElementById('cd-hours').innerText = '00';
+                document.getElementById('cd-minutes').innerText = '00';
+                document.getElementById('cd-seconds').innerText = '00';
+                return;
+            }
+
+            const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+            const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+            document.getElementById('cd-days').innerText = String(days).padStart(2, '0');
+            document.getElementById('cd-hours').innerText = String(hours).padStart(2, '0');
+            document.getElementById('cd-minutes').innerText = String(minutes).padStart(2, '0');
+            document.getElementById('cd-seconds').innerText = String(seconds).padStart(2, '0');
+        }
+
+        setInterval(atualizarContagem, 1000);
+        atualizarContagem();
+
+        // ==========================================
+        // 2. COPIAR ENDEREÇO (FALLBACK SEGURO)
+        // ==========================================
+        function copiarTextoSeguro(texto, elementId, textoOriginal) {
+            const tempInput = document.createElement('textarea');
+            tempInput.value = texto;
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            try {
+                document.execCommand('copy');
+                const label = document.getElementById(elementId);
+                if (label) {
+                    label.innerText = 'Copiado!';
+                    setTimeout(() => { label.innerText = textoOriginal; }, 2500);
+                }
+            } catch (err) {
+                console.error('Erro ao copiar texto:', err);
+            }
+            document.body.removeChild(tempInput);
+        }
+
+        function copiarEndereco() {
+            const endereco = 'LaBlanca - R. Kinzo Tsunida, 17 - Jardim São Mateus, Registro - SP, 11900-000';
+            copiarTextoSeguro(endereco, 'btn-copy-text', 'Copiar Endereço');
+        }
+
+        // ==========================================
+        // 3. ABAS DO CARDÁPIO
+        // ==========================================
+        function switchMenuTab(aba, botao) {
+            document.querySelectorAll('.menu-content').forEach(el => el.classList.add('hidden'));
+            document.getElementById('tab-' + aba).classList.remove('hidden');
+
+            document.querySelectorAll('.menu-tab').forEach(btn => {
+                btn.classList.remove('bg-purple-900/60', 'text-purple-200', 'border-purple-700/50');
+                btn.classList.add('bg-zinc-900', 'text-zinc-400', 'border', 'border-zinc-800');
+                btn.setAttribute('aria-selected', 'false');
+            });
+
+            botao.classList.remove('bg-zinc-900', 'text-zinc-400', 'border-zinc-800');
+            botao.classList.add('bg-purple-900/60', 'text-purple-200', 'border', 'border-purple-700/50');
+            botao.setAttribute('aria-selected', 'true');
+        }
+
+        // Navegação por teclado nas abas do cardápio
+        const menuTabs = document.getElementById('menu-tabs');
+        if (menuTabs) {
+            menuTabs.addEventListener('keydown', (e) => {
+                const tabs = Array.from(menuTabs.querySelectorAll('.menu-tab'));
+                const idx = tabs.indexOf(document.activeElement);
+                if (idx === -1) return;
+                let next = null;
+                if (e.key === 'ArrowRight' || e.key === 'ArrowDown') next = tabs[(idx + 1) % tabs.length];
+                else if (e.key === 'ArrowLeft' || e.key === 'ArrowUp') next = tabs[(idx - 1 + tabs.length) % tabs.length];
+                else if (e.key === 'Home') next = tabs[0];
+                else if (e.key === 'End') next = tabs[tabs.length - 1];
+                if (next) {
+                    e.preventDefault();
+                    next.focus();
+                    next.click();
+                }
+            });
+        }
+
+        // ==========================================
+        // 4. GERENCIAMENTO DE ACOMPANHANTES & CÁLCULO
+        // ==========================================
+        let guestCounter = 0;
+
+        function adicionarAcompanhante() {
+            guestCounter++;
+            const container = document.getElementById('guests-container');
+            const row = document.createElement('div');
+            row.id = `guest-row-${guestCounter}`;
+            row.className = 'guest-item bg-bgDark/80 border border-gray-800 rounded-xl p-4 grid grid-cols-1 sm:grid-cols-12 gap-3 items-end';
+
+            row.innerHTML = `
+                <div class="sm:col-span-6">
+                    <label class="block text-sm text-gray-400 mb-1">Nome completo do acompanhante</label>
+                    <input type="text" required autocomplete="name" placeholder="Nome completo" class="guest-name w-full bg-cardDark border border-gray-700 focus:border-gold focus:outline-none rounded-lg px-3.5 py-2.5 text-sm text-white placeholder-gray-500">
+                </div>
+                <div class="sm:col-span-5">
+                    <label class="block text-sm text-gray-400 mb-1">Faixa etária</label>
+                    <select onchange="recalcularTotal()" class="guest-age w-full bg-cardDark border border-gray-700 focus:border-gold focus:outline-none rounded-lg px-3 py-2.5 text-sm text-white">
+                        <option value="154">10 anos ou mais — R$ 154,00</option>
+                        <option value="77">6 a 9 anos — R$ 77,00</option>
+                        <option value="0">Até 5 anos — Grátis</option>
+                    </select>
+                </div>
+                <div class="sm:col-span-1 flex justify-end">
+                    <button type="button" onclick="removerAcompanhante(${guestCounter})" title="Remover acompanhante" class="w-full sm:w-10 h-10 rounded-lg bg-red-950/50 hover:bg-red-900/70 text-red-400 border border-red-900/50 flex items-center justify-center transition">
+                        <i class="fa-solid fa-trash-can text-xs"></i>
+                    </button>
+                </div>
+            `;
+            container.appendChild(row);
+            recalcularTotal();
+        }
+
+        function removerAcompanhante(id) {
+            const el = document.getElementById(`guest-row-${id}`);
+            if (el) {
+                el.remove();
+                recalcularTotal();
+            }
+        }
+
+        function formatarMoeda(valor) {
+            return valor.toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' });
+        }
+
+        function recalcularTotal() {
+            const mainVal = parseFloat(document.getElementById('main-age').value) || 0;
+            const guestSelects = document.querySelectorAll('.guest-age');
+
+            let total = mainVal;
+            let count154 = mainVal === 154 ? 1 : 0;
+            let count77 = mainVal === 77 ? 1 : 0;
+            let count0 = mainVal === 0 ? 1 : 0;
+
+            guestSelects.forEach(sel => {
+                const val = parseFloat(sel.value) || 0;
+                total += val;
+                if (val === 154) count154++;
+                else if (val === 77) count77++;
+                else count0++;
+            });
+
+            const totalPessoas = 1 + guestSelects.length;
+            document.getElementById('summary-count').innerText = `${totalPessoas} ${totalPessoas === 1 ? 'pessoa' : 'pessoas'}`;
+            document.getElementById('summary-total').innerText = formatarMoeda(total);
+
+            const breakdownLines = [];
+            if (count154 > 0) breakdownLines.push(`<div>• ${count154}x Adulto / +10 anos (${formatarMoeda(count154 * 154)})</div>`);
+            if (count77 > 0) breakdownLines.push(`<div>• ${count77}x Criança 6 a 9 anos (${formatarMoeda(count77 * 77)})</div>`);
+            if (count0 > 0) breakdownLines.push(`<div>• ${count0}x Criança até 5 anos (De grátis)</div>`);
+
+            document.getElementById('summary-breakdown').innerHTML = breakdownLines.join('');
+        }
+
+        function alternarCampoAlergia() {
+            const checked = document.getElementById('no-allergy-check').checked;
+            const wrapper = document.getElementById('allergy-input-wrapper');
+            const textarea = document.getElementById('allergy-details');
+            if (checked) {
+                wrapper.classList.add('opacity-40', 'pointer-events-none');
+                textarea.value = '';
+            } else {
+                wrapper.classList.remove('opacity-40', 'pointer-events-none');
+            }
+        }
+
+        // ==========================================
+        // 5. PROCESSAMENTO DO FORMULÁRIO & MODAL
+        // ==========================================
+        let mensagemGerada = '';
+
+        function obterRotuloIdade(valor) {
+            if (valor === 154) return '10+ anos (R$ 154,00)';
+            if (valor === 77) return '6 a 9 anos (R$ 77,00)';
+            return 'Até 5 anos (Grátis)';
+        }
+
+        function processarConfirmacao(event) {
+            event.preventDefault();
+            const errorBox = document.getElementById('form-error');
+            errorBox.classList.add('hidden');
+
+            const mainName = document.getElementById('main-name').value.trim();
+            const mainAgeVal = parseFloat(document.getElementById('main-age').value);
+
+            if (!mainName) {
+                errorBox.innerText = 'Por favor, preencha o seu nome completo.';
+                errorBox.classList.remove('hidden');
+                return;
+            }
+
+            const guests = [];
+            let hasEmptyGuest = false;
+            document.querySelectorAll('.guest-item').forEach(row => {
+                const gName = row.querySelector('.guest-name').value.trim();
+                const gAge = parseFloat(row.querySelector('.guest-age').value);
+                if (!gName) hasEmptyGuest = true;
+                guests.push({ name: gName, ageVal: gAge });
+            });
+
+            if (hasEmptyGuest) {
+                errorBox.innerText = 'Por favor, preencha o nome completo de todos os acompanhantes adicionados (ou remova os campos vazios).';
+                errorBox.classList.remove('hidden');
+                return;
+            }
+
+            const noAllergy = document.getElementById('no-allergy-check').checked;
+            const allergyText = document.getElementById('allergy-details').value.trim();
+            const restricaoFinal = noAllergy || !allergyText ? 'Nenhuma restrição informada' : allergyText;
+
+            let totalValor = mainAgeVal;
+            let listaTexto = `1. ${mainName} — ${obterRotuloIdade(mainAgeVal)}`;
+
+            guests.forEach((g, idx) => {
+                totalValor += g.ageVal;
+                listaTexto += `\n${idx + 2}. ${g.name} — ${obterRotuloIdade(g.ageVal)}`;
+            });
+
+            mensagemGerada =
+`Olá Ana! Confirmo presença na sua formatura (25/02/2027 - LaBlanca) 🎓✨
+
+*CONVIDADOS (${1 + guests.length}):*
+${listaTexto}
+
+*RESTRIÇÕES / ALERGIAS:*
+${restricaoFinal}
+
+*VALOR TOTAL CALCULADO:* ${formatarMoeda(totalValor)}`;
+
+            document.getElementById('modal-summary-box').innerText = mensagemGerada;
+
+            // Link direto para WhatsApp (sem número fixo, permite escolher o contato da Ana no WhatsApp ou substituir pelo número dela)
+            const whatsappUrl = `https://api.whatsapp.com/send?text=${encodeURIComponent(mensagemGerada)}`;
+            document.getElementById('whatsapp-send-link').href = whatsappUrl;
+
+            const modal = document.getElementById('confirmation-modal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function fecharModal() {
+            const modal = document.getElementById('confirmation-modal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        function copiarResumo() {
+            copiarTextoSeguro(mensagemGerada, 'btn-copy-summary', 'Copiar Texto');
+        }
+
+        // ==========================================
+        // 6.1 SOM DE PALMAS (GERADO NO NAVEGADOR)
+        // ==========================================
+        let palmasTocadas = false;
+        let palmasAudio = null;
+
+        function gerarWavPalmas() {
+            const sr = 22050;
+            const dur = 4.2;
+            const n = Math.floor(sr * dur);
+            const amostras = new Float32Array(n);
+
+            const nota = (freq, inicio, duracao, volume) => {
+                const start = Math.floor(inicio * sr);
+                const len = Math.floor(duracao * sr);
+                for (let i = 0; i < len && start + i < n; i++) {
+                    const t = i / sr;
+                    const env = Math.min(1, i / (0.012 * sr)) * Math.exp(-2.6 * (i / len));
+                    const onda =
+                        Math.sin(2 * Math.PI * freq * t) * 0.6 +
+                        Math.sin(2 * Math.PI * freq * 2 * t) * 0.25 +
+                        Math.sin(2 * Math.PI * freq * 3 * t) * 0.12;
+                    amostras[start + i] += onda * env * volume;
+                }
+            };
+
+            // Melodia alegre de festa
+            const C5 = 523.25, E5 = 659.25, G5 = 783.99, C6 = 1046.5;
+            nota(E5, 0.00, 0.18, 0.34);
+            nota(E5, 0.20, 0.18, 0.34);
+            nota(E5, 0.40, 0.18, 0.34);
+            nota(C5, 0.60, 0.18, 0.34);
+            nota(E5, 0.80, 0.18, 0.34);
+            nota(G5, 1.00, 0.38, 0.36);
+            nota(G5, 1.45, 0.38, 0.36);
+
+            nota(C5, 1.90, 0.18, 0.34);
+            nota(C5, 2.10, 0.18, 0.34);
+            nota(C5, 2.30, 0.18, 0.34);
+            nota(G5, 2.50, 0.18, 0.34);
+            nota(E5, 2.70, 0.40, 0.36);
+
+            // Acorde final "tchan"
+            nota(C5, 3.15, 0.9, 0.22);
+            nota(E5, 3.15, 0.9, 0.22);
+            nota(G5, 3.15, 0.9, 0.22);
+            nota(C6, 3.15, 0.9, 0.22);
+
+            // Palmas no ritmo
+            [0, 0.5, 1.0, 1.5, 1.9, 2.4, 2.9, 3.15].forEach(inicio => {
+                const start = Math.floor(inicio * sr);
+                const len = Math.floor(0.07 * sr);
+                let prev = 0;
+                for (let i = 0; i < len && start + i < n; i++) {
+                    const env = Math.exp(-i / (len * 0.25));
+                    const ruido = Math.random() * 2 - 1;
+                    prev += 0.5 * (ruido - prev);
+                    amostras[start + i] += prev * env * 0.3;
+                }
+            });
+
+            let max = 0;
+            for (let i = 0; i < n; i++) max = Math.max(max, Math.abs(amostras[i]));
+            const norm = max > 0 ? 0.9 / max : 1;
+
+            const buffer = new ArrayBuffer(44 + n * 2);
+            const view = new DataView(buffer);
+            const escreverString = (offset, texto) => {
+                for (let i = 0; i < texto.length; i++) view.setUint8(offset + i, texto.charCodeAt(i));
+            };
+            escreverString(0, 'RIFF');
+            view.setUint32(4, 36 + n * 2, true);
+            escreverString(8, 'WAVE');
+            escreverString(12, 'fmt ');
+            view.setUint32(16, 16, true);
+            view.setUint16(20, 1, true);
+            view.setUint16(22, 1, true);
+            view.setUint32(24, sr, true);
+            view.setUint32(28, sr * 2, true);
+            view.setUint16(32, 2, true);
+            view.setUint16(34, 16, true);
+            escreverString(36, 'data');
+            view.setUint32(40, n * 2, true);
+
+            for (let i = 0; i < n; i++) {
+                const s = Math.max(-1, Math.min(1, amostras[i] * norm));
+                view.setInt16(44 + i * 2, s < 0 ? s * 0x8000 : s * 0x7FFF, true);
+            }
+
+            const blob = new Blob([view], { type: 'audio/wav' });
+            return URL.createObjectURL(blob);
+        }
+
+
+        function tocarPalmas() {
+            try {
+                if (!palmasAudio) {
+                    palmasAudio = new Audio('./sons/palmas-bravooooo.mp3');
+                    palmasAudio.preload = 'auto';
+                    palmasAudio.volume = 0.8;
+                }
+                
+                palmasAudio.currentTime = 0;
+                const p = palmasAudio.play();
+                
+                if (p && typeof p.catch === 'function') {
+                    p.catch(err => console.error('Não foi possível tocar as palmas:', err));
+                }
+            } catch (err) {
+                console.error('Não foi possível tocar as palmas:', err);
+            }
+        }
+
+        // ==========================================
+        // 7. ASSISTENTE DE APRESENTAÇÃO (WIZARD)
+        // ==========================================
+        const TOTAL_PASSOS = 12;
+        let passoAtual = 1;
+
+        const progressEl = document.getElementById('scroll-progress');
+        const stepCurrentEl = document.getElementById('step-current');
+        const stepTotalEl = document.getElementById('step-total');
+        const btnPrev = document.getElementById('btn-prev');
+        const btnNext = document.getElementById('btn-next');
+        const btnNextLabel = document.getElementById('btn-next-label');
+        const stepDots = Array.from(document.querySelectorAll('.step-dot'));
+        const wizardSteps = Array.from(document.querySelectorAll('.wizard-step'));
+
+        const rotulosProximo = {
+            10: 'Confirmar agora',
+            11: 'Ver hotéis'
+        };
+
+        function atualizarIndicadores() {
+            if (stepCurrentEl) stepCurrentEl.innerText = passoAtual;
+            if (stepTotalEl) stepTotalEl.innerText = TOTAL_PASSOS;
+            if (progressEl) progressEl.style.width = ((passoAtual / TOTAL_PASSOS) * 100) + '%';
+
+            stepDots.forEach(dot => {
+                const ativo = parseInt(dot.dataset.step, 10) === passoAtual;
+                dot.classList.toggle('bg-neonPink', ativo);
+                dot.classList.toggle('bg-gray-700', !ativo);
+                dot.setAttribute('aria-current', ativo ? 'step' : 'false');
+            });
+
+            if (btnPrev) btnPrev.disabled = passoAtual === 1;
+
+            if (btnNext) {
+                const ultimo = passoAtual === TOTAL_PASSOS;
+                btnNext.classList.toggle('hidden', ultimo);
+                if (btnNextLabel) btnNextLabel.innerText = rotulosProximo[passoAtual] || 'Continuar';
+            }
+        }
+
+        function irParaPasso(n) {
+            passoAtual = Math.min(TOTAL_PASSOS, Math.max(1, n));
+
+            wizardSteps.forEach(sec => {
+                const ativo = parseInt(sec.dataset.step, 10) === passoAtual;
+                sec.classList.toggle('hidden', !ativo);
+                sec.classList.remove('slide-in');
+                if (ativo) {
+                    void sec.offsetWidth;
+                    sec.classList.add('slide-in');
+                }
+            });
+
+            atualizarIndicadores();
+            window.scrollTo({ top: 0, behavior: 'auto' });
+
+            // Flash de brilho na troca de slide
+            const flash = document.getElementById('fx-flash');
+            if (flash) {
+                flash.classList.remove('fx-flash');
+                void flash.offsetWidth;
+                flash.classList.add('fx-flash');
+            }
+
+            // Palmas tocam automaticamente ao entrar no slide dos pais
+            if (passoAtual === 8 && !palmasTocadas) {
+                palmasTocadas = true;
+                tocarPalmas();
+            }
+        }
+
+        function proximoPasso() {
+            irParaPasso(passoAtual + 1);
+        }
+
+        function passoAnterior() {
+            irParaPasso(passoAtual - 1);
+        }
+
+        // Seleção Sim / Não na confirmação
+        function escolherPresenca(vai) {
+            const painelSim = document.getElementById('rsvp-yes-panel');
+            const painelNao = document.getElementById('rsvp-no-panel');
+            const btnVou = document.getElementById('btn-vou');
+            const btnNaoVou = document.getElementById('btn-nao-vou');
+
+            if (painelSim) painelSim.classList.toggle('hidden', !vai);
+            if (painelNao) painelNao.classList.toggle('hidden', vai);
+
+            if (btnVou) {
+                btnVou.classList.toggle('bg-marsala', vai);
+                btnVou.classList.toggle('text-white', vai);
+                btnVou.classList.toggle('bg-cardDark', !vai);
+                btnVou.classList.toggle('text-gray-300', !vai);
+                btnVou.setAttribute('aria-pressed', vai ? 'true' : 'false');
+            }
+
+            if (btnNaoVou) {
+                btnNaoVou.classList.toggle('bg-zinc-700', !vai);
+                btnNaoVou.classList.toggle('text-white', !vai);
+                btnNaoVou.classList.toggle('bg-cardDark', vai);
+                btnNaoVou.classList.toggle('text-gray-300', vai);
+                btnNaoVou.setAttribute('aria-pressed', vai ? 'false' : 'true');
+            }
+        }
+
+        // Dots clicáveis
+        stepDots.forEach(dot => {
+            dot.addEventListener('click', () => irParaPasso(parseInt(dot.dataset.step, 10)));
+        });
+
+        // Navegação por teclado (setas) entre slides
+        document.addEventListener('keydown', (e) => {
+            if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
+            if (e.target.closest('input, textarea, select, [contenteditable="true"]')) return;
+            if (e.target.closest('.menu-tab')) return;
+
+            const modal = document.getElementById('confirmation-modal');
+            if (modal && !modal.classList.contains('hidden')) return;
+
+            if (e.key === 'ArrowRight') {
+                if (passoAtual < TOTAL_PASSOS) proximoPasso();
+            } else {
+                if (passoAtual > 1) passoAnterior();
+            }
+        });
+
+        // ==========================================
+        // 8. CORAÇÕES E EFEITOS BREGA
+        // ==========================================
+        function iniciarCoracoes() {
+            const layer = document.getElementById('fx-layer');
+            if (!layer) return;
+            const reduzir = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+            if (reduzir) return;
+
+            const emojis = ['💖', '❤️', '💕', '💘', '💗', '✨', '🌸'];
+
+            function soltarCoracao() {
+                const el = document.createElement('span');
+                el.className = 'fx-heart';
+                el.textContent = emojis[Math.floor(Math.random() * emojis.length)];
+                el.style.left = (5 + Math.random() * 90) + 'vw';
+                el.style.bottom = (3 + Math.random() * 28) + 'vh';
+                el.style.fontSize = (14 + Math.random() * 24) + 'px';
+                el.style.animationDuration = (2.6 + Math.random() * 2) + 's';
+                layer.appendChild(el);
+                setTimeout(() => el.remove(), 5200);
+            }
+
+            for (let i = 0; i < 3; i++) setTimeout(soltarCoracao, i * 350);
+            setInterval(soltarCoracao, 1100);
+        }
+
+        irParaPasso(1);
+        iniciarCoracoes();
+    </script>
+</body>
+</html>
